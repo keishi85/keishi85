@@ -1,4 +1,4 @@
-<h1><img src="assets/profile-header.svg" width="1040" alt="Keishi Kaneko 🏋️"></h1>
+<h1><img src="assets/profile-header.webp" width="1040" alt="Keishi Kaneko 🏋️"></h1>
 
 [日本語](#こんにちは)　·　[English](#english)
 
