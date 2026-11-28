@@ -12,7 +12,7 @@
 
 <samp>Swift　·　Python　·　JavaScript</samp>
 
-## 作ったもの
+## Project
 
 ### 筋トレスーパーノート
 
