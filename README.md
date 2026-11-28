@@ -1,8 +1,8 @@
 <h1><img src="assets/profile-header.webp" width="1040" alt="Keishi Kaneko"></h1>
 
-[日本語](#Hi there)　·　[English](#english)
+[日本語](#こんにちは)　·　[English](#english)
 
-## Hi, there
+## こんにちは
 
 🎓 千葉大学大学院 融合理工学府 基幹工学専攻 医工学コースに在籍しています。2027年からはメガベンチャーでソフトウェアエンジニアとして働く予定です。
 
