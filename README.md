@@ -10,7 +10,9 @@
 - 🔬 研究室では医用画像処理や機械学習に取り組んでいます。
 - 🛠️ 日々の手間を減らす自動化ツールも作っています。
 
-<samp>Swift　·　Python　·　JavaScript</samp>
+### Skills
+
+![Swift, Python, JavaScript](https://skillicons.dev/icons?i=swift,py,js)
 
 ## Project
 
