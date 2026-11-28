@@ -131,7 +131,9 @@ I wanted a simple way to do both in my own training, so I built this iPhone app 
 User feedback led me to prototype a video-based form review feature that detects body pose and displays joint angles. The feature is in development.
 
 <p align="center">
-  <img src="assets/workout-app.png" width="260" alt="Workout timeline showing exercises, weights, repetitions, and personal records">
+  <img src="assets/workout-entry.png" width="210" alt="Set entry with weight, reps, and a personal-record indicator">
+  <img src="assets/workout-app.png" width="210" alt="Workout timeline showing exercises, weights, repetitions, and personal records">
+  <img src="assets/workout-history.png" width="210" alt="Bench press history grouped by date, with the weight and reps for each set">
 </p>
 
 ### Notion → Slack Reminders
@@ -169,7 +171,9 @@ A scheduled Slack digest of unfinished Notion tasks planned for today or earlier
 [**App Storeで見る ↗**](https://apps.apple.com/jp/app/id6782400356)
 
 <p align="center">
-  <img src="assets/workout-app.png" width="260" alt="筋トレスーパーノートのタイムラインに、仲間の種目、重量、回数と自己ベスト更新が並んでいる画面">
+  <img src="assets/workout-entry.png" width="210" alt="重量と回数を入力し、自己ベストの更新を確認するセット記録画面">
+  <img src="assets/workout-app.png" width="210" alt="筋トレスーパーノートのタイムラインに、仲間の種目、重量、回数と自己ベスト更新が並んでいる画面">
+  <img src="assets/workout-history.png" width="210" alt="ベンチプレスの重量と回数を日付別に振り返る履歴画面">
 </p>
 
 ### Notion → Slack通知
