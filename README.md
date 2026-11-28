@@ -18,6 +18,7 @@
 
 <p>
   <img src="assets/skills/skill-icons-swift.svg" alt="Swift" title="Swift" width="42" height="42">
+  <img src="assets/skills/skill-icons-golang.svg" alt="Go" title="Go (Golang)" width="42" height="42">
   <img src="assets/skills/skill-icons-python-dark.svg" alt="Python" title="Python" width="42" height="42">
   <img src="assets/skills/skill-icons-javascript.svg" alt="JavaScript" title="JavaScript" width="42" height="42">
   <img src="assets/skills/skill-icons-typescript.svg" alt="TypeScript" title="TypeScript" width="42" height="42">
@@ -37,17 +38,9 @@
   <img src="assets/skills/skill-icons-react-dark.svg" alt="React" title="React" width="42" height="42">
   <img src="assets/skills/skill-icons-nextjs-dark.svg" alt="Next.js" title="Next.js" width="42" height="42">
   <img src="assets/skills/skill-icons-nodejs-dark.svg" alt="Node.js" title="Node.js" width="42" height="42">
-  <img src="assets/skills/skill-icons-deno-dark.svg" alt="Deno" title="Deno" width="42" height="42">
-  <img src="assets/skills/skill-icons-expressjs-dark.svg" alt="Express" title="Express" width="42" height="42">
-  <img src="assets/skills/skill-icons-django.svg" alt="Django" title="Django" width="42" height="42">
   <img src="assets/skills/skill-icons-flask-dark.svg" alt="Flask" title="Flask" width="42" height="42">
   <img src="assets/skills/skill-icons-fastapi.svg" alt="FastAPI" title="FastAPI" width="42" height="42">
   <img src="assets/skills/skill-icons-tailwindcss-dark.svg" alt="Tailwind CSS" title="Tailwind CSS" width="42" height="42">
-  <img src="assets/skills/skill-icons-vite-dark.svg" alt="Vite" title="Vite" width="42" height="42">
-  <img src="assets/skills/devicon-zustand.svg" alt="Zustand" title="Zustand" width="42" height="42">
-  <img src="assets/skills/logos-zod.svg" alt="Zod" title="Zod" width="42" height="42">
-  <img src="assets/skills/logos-leaflet.svg" alt="Leaflet" title="Leaflet" width="42" height="42">
-  <img src="assets/skills/devicon-jinja.svg" alt="Jinja" title="Jinja" width="42" height="42">
 </p>
 
 **Databases & cloud**
@@ -58,7 +51,6 @@
   <img src="assets/skills/skill-icons-postgresql-dark.svg" alt="PostgreSQL" title="PostgreSQL" width="42" height="42">
   <img src="assets/skills/skill-icons-mongodb.svg" alt="MongoDB" title="MongoDB" width="42" height="42">
   <img src="assets/skills/skill-icons-sqlite.svg" alt="SQLite" title="SQLite" width="42" height="42">
-  <img src="assets/skills/devicon-sqlalchemy.svg" alt="SQLAlchemy" title="SQLAlchemy" width="42" height="42">
   <img src="assets/skills/skill-icons-docker.svg" alt="Docker" title="Docker" width="42" height="42">
   <img src="assets/skills/skill-icons-nginx.svg" alt="NGINX" title="NGINX" width="42" height="42">
   <img src="assets/skills/skill-icons-gcp-dark.svg" alt="Google Cloud" title="Google Cloud" width="42" height="42">
@@ -122,7 +114,7 @@
 - **Apple platforms** · SwiftUI, UIKit, AppKit, Combine, Core Location, AVFoundation, Swift Charts, XCTest
 - **Data & imaging** · MONAI, pydicom, Pillow, scikit-image, torchvision, LightGBM, XGBoost, SHAP, sentence-transformers (CLIP)
 - **Storage & services** · SQL, PL/pgSQL, Firebase Authentication, Cloud Firestore, Cloud Storage for Firebase, Supabase Edge Functions, Google Cloud Scheduler, Google Places API
-- **Web & tooling** · Docker Compose, GNU Make, React Leaflet, Uvicorn, Gunicorn
+- **Web & tooling** · Docker Compose, GNU Make, Uvicorn, Gunicorn
 
 </details>
 
