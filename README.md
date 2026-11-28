@@ -1,8 +1,6 @@
-# Keishi Kaneko 🏋️
+<h1><img src="assets/profile-header.svg" width="1040" alt="Keishi Kaneko 🏋️"></h1>
 
-[日本語](#こんにちは) · [English](#english)
-
-![Swift](https://img.shields.io/badge/Swift-24262B?style=flat&logo=swift&logoColor=FF7540) ![Python](https://img.shields.io/badge/Python-24262B?style=flat&logo=python&logoColor=70B7E6) ![JavaScript](https://img.shields.io/badge/JavaScript-24262B?style=flat&logo=javascript&logoColor=F7DF1E)
+[日本語](#こんにちは)　·　[English](#english)
 
 ## こんにちは
 
@@ -12,21 +10,29 @@
 - 🔬 研究室では医用画像処理や機械学習に取り組んでいます。
 - 🛠️ 日々の手間を減らす自動化ツールも作っています。
 
+<samp>Swift　·　Python　·　JavaScript</samp>
+
 ## 作ったもの
 
 ### 筋トレスーパーノート
 
-**筋トレを記録して、自己ベストを仲間と共有。** 自分のトレーニングで欲しかった記録・共有の仕組みを、SwiftUIとFirebaseで個人開発し、iPhoneアプリとしてApp Storeで公開しました。
+**筋トレを記録して、自己ベストを仲間と共有。**
 
-[**App Storeで見る ↗**](https://apps.apple.com/jp/app/id6782400356)
-
-<img src="assets/workout-app.png" width="248" alt="筋トレスーパーノートのタイムラインに、仲間の種目、重量、回数と自己ベスト更新が並んでいる画面">
+自分のトレーニングで欲しかった記録・共有の仕組みを、SwiftUIとFirebaseで個人開発し、iPhoneアプリとしてApp Storeで公開しました。
 
 利用者の声をきっかけに、トレーニング動画でフォームを振り返る機能も開発中です。動画から骨格を検出し、関節角度を表示するところまで試作しました。
 
+[**App Storeで見る ↗**](https://apps.apple.com/jp/app/id6782400356)
+
+<p align="center">
+  <img src="assets/workout-app.png" width="260" alt="筋トレスーパーノートのタイムラインに、仲間の種目、重量、回数と自己ベスト更新が並んでいる画面">
+</p>
+
 ### Notion → Slack通知
 
-実行日が今日以前の未完了タスクをNotionから拾い、Slackに1通で届ける自動化ツールです。[GitHubで見る ↗](https://github.com/keishi85/notion-integration)
+実行日が今日以前の未完了タスクをNotionから拾い、Slackに1通で届ける自動化ツールです。
+
+[GitHubで見る ↗](https://github.com/keishi85/notion-integration)
 
 ## 研究・発表
 
@@ -50,7 +56,9 @@
 
 ### 筋トレスーパーノート · Workout Log
 
-**Log your lifts and share personal records with friends.** I wanted a simple way to do both in my own training, so I built this iPhone app with SwiftUI and Firebase and released it on the App Store.
+**Log your lifts and share personal records with friends.**
+
+I wanted a simple way to do both in my own training, so I built this iPhone app with SwiftUI and Firebase and released it on the App Store.
 
 [**View on the App Store ↗**](https://apps.apple.com/us/app/id6782400356)
 
@@ -58,7 +66,9 @@ User feedback led me to prototype a video-based form review feature that detects
 
 ### Notion → Slack Reminders
 
-A scheduled Slack digest of unfinished Notion tasks planned for today or earlier. [View on GitHub ↗](https://github.com/keishi85/notion-integration)
+A scheduled Slack digest of unfinished Notion tasks planned for today or earlier.
+
+[View on GitHub ↗](https://github.com/keishi85/notion-integration)
 
 ## Research & Talks
 
